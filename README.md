@@ -38,7 +38,7 @@ Then ask naturally ("make a battlecard vs Acme") or call a skill directly: `/pmm
 
 **Claude (web, desktop, mobile)**
 
-Download a zip from [Releases](../../releases) and upload it to Claude as a custom skill, if your plan allows custom skills. Each skill is one self-contained `SKILL.md`.
+Download a zip from [Releases](../../releases) (or zip one folder from `plugins/pmm-skills/skills/` yourself) and upload it to Claude as a custom skill, if your plan allows custom skills. Each skill is one self-contained `SKILL.md`.
 
 **Anything else**
 

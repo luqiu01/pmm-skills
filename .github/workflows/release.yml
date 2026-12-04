@@ -1,7 +1,14 @@
 name: Release
 
-# Push a tag like v1.0.0 to publish one zip per skill, for uploading to Claude.
+# Publishes one zip per skill, for uploading to Claude as a custom skill.
+# Run it from the Actions tab (Release -> Run workflow), or push a tag like v1.0.1.
 on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version tag to create, e.g. v1.0.0"
+        required: true
+        default: "v1.0.0"
   push:
     tags: ["v*"]
 
@@ -14,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/package.sh
-      - run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --notes "One zip per skill. Upload a zip to Claude as a custom skill."
+      - run: gh release create "$VERSION" dist/*.zip --target "$GITHUB_SHA" --title "$VERSION" --notes "One zip per skill. Upload a zip to Claude as a custom skill."
         env:
           GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || github.ref_name }}
