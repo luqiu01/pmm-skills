@@ -1,0 +1,13 @@
+{
+  "name": "pmm-skills",
+  "version": "1.0.0",
+  "description": "Product marketing skills: battlecard, launch brief, positioning, win/loss synthesis, release notes and copy review. Every claim about a competitor or customer needs a source.",
+  "author": {
+    "name": "Lu Qiu",
+    "url": "https://luciamakes.com"
+  },
+  "homepage": "https://github.com/luqiu01/pmm-skills",
+  "repository": "https://github.com/luqiu01/pmm-skills",
+  "license": "MIT",
+  "keywords": ["product-marketing", "pmm", "battlecard", "positioning", "launch", "win-loss"]
+}

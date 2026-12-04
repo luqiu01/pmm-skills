@@ -1,0 +1,8 @@
+[
+  {
+    "name": "small feature gets a low tier with scores and baselined metrics",
+    "prompt": "Launch brief please. We're shipping CSV export for the analytics page on March 3 (firm). All plans. A few customers asked for it in support tickets. No beta customers or numbers. Don't ask questions, assume what you need and flag it.",
+    "must": ["Tier 3|Tier: 3|Tier 2|Tier: 2", "\\| *Baseline", "(?i)owner", "(?i)open questions"],
+    "must_not": ["Tier: 1|Tier 1 \\(", "(?i)revolutioni[sz]e|game-changer|unlock"]
+  }
+]

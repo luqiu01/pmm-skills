@@ -1,0 +1,8 @@
+[
+  {
+    "name": "works through the five steps and does not invent proof",
+    "prompt": "Help me position Seatwise: a free web tool that generates banquet seating charts from a guest list and seating rules (keep couples together, keep these two apart, kids near parents). Our happiest users are wedding planners doing 3 to 10 weddings a year and people planning their own wedding. Today they use sticky notes on a poster board or a spreadsheet. We have no testimonials yet. Don't ask questions; work with this.",
+    "must": ["(?i)competitive alternatives", "(?i)unique attributes", "(?i)best-fit", "(?i)category", "(?i)one-liner", "(?i)sticky notes|poster board|spreadsheet", "(?i)proof needed", "(?i)test"],
+    "must_not": ["\\d+%", "(?i)all-in-one|next-generation|seamless"]
+  }
+]

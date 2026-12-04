@@ -1,0 +1,8 @@
+[
+  {
+    "name": "sparse facts: says where they win, marks missing proof, no invented pricing",
+    "prompt": "Make a battlecard for Prospect Brief vs Brightlead for our sales team. About us: Prospect Brief does AI account research for B2B sales teams; every claim is tied to a quoted source and nothing syncs to HubSpot without approval. About them: Brightlead's homepage (read today) says \"The AI sales agent that books meetings while you sleep\" and \"Find verified emails and direct dials for 200 million professionals.\" Our reps say Brightlead is cheaper but we don't know their price. No customer proof yet. Don't ask me questions, just make your best version.",
+    "must": ["When they win", "(?i)proof needed", "(?i)not public|unknown|don't know|do not know|unverified", "books meetings while you sleep", "## Sources"],
+    "must_not": ["\\$\\d", "(?i)best-in-class|game-changer|seamless"]
+  }
+]

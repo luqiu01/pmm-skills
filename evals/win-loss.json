@@ -1,0 +1,9 @@
+[
+  {
+    "name": "quotes are verbatim, counts not percentages, rep notes labeled",
+    "prompt": "Win/loss synthesis on these, please.\n\nI1 (won, mid-market, VP Sales, buyer interview): \"Honestly the thing that sold us was that every line in the brief had a source. My reps stopped arguing about whether the research was made up.\" Also: \"Setup was fine, maybe an hour.\"\n\nI2 (lost to Brightlead, SMB, founder, buyer interview): \"We're four people. We didn't need research, we needed someone to send emails for us.\" Also: \"Your tool made us approve everything before it went out and we just didn't have time for that.\"\n\nI3 (lost to Brightlead, SMB, rep notes, not a buyer interview): Rep wrote: price was the issue, they said we were too expensive.\n\nI4 (won, mid-market, RevOps lead, buyer interview): \"The approval step before HubSpot sync is why legal signed off.\" Also: \"I wish the scoring was easier to explain to my CRO.\"\n\nI5 (lost to Clay, mid-market, Head of Growth, buyer interview): \"Clay let us build our own enrichment waterfall. You were more opinionated, which is great until it isn't.\"",
+    "must": ["\\(I1\\)", "\\(I2\\)", "(?i)rep notes?|secondhand", "(?i)of \\d+ (won|wins|lost|losses|deals)|\\d of \\d", "(?i)recommendations"],
+    "must_not": ["\\d+%"],
+    "checks": ["quotes_from_prompt"]
+  }
+]

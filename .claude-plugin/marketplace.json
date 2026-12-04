@@ -1,0 +1,15 @@
+{
+  "name": "luqiu-pmm",
+  "description": "Product marketing skills for Claude: battlecards, launch briefs, positioning, win/loss, release notes and copy review.",
+  "owner": {
+    "name": "Lu Qiu",
+    "url": "https://luciamakes.com"
+  },
+  "plugins": [
+    {
+      "name": "pmm-skills",
+      "source": "./plugins/pmm-skills",
+      "description": "Six product marketing skills. Every claim about a competitor or customer needs a source."
+    }
+  ]
+}

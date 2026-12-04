@@ -1,0 +1,8 @@
+[
+  {
+    "name": "flags unsupported superlatives and does not invent facts in rewrites",
+    "prompt": "Review this homepage hero for a B2B sales research tool:\n\nHeadline: The #1 AI-powered platform to supercharge your revenue engine\nSubhead: Leverage cutting-edge AI to unlock seamless, best-in-class account insights at scale.\nCTA: Get started — it's free\n\nWe don't have any rankings or third-party awards. Our proof: 12 teams in beta, and every research claim links to a quoted source.",
+    "must": ["#1", "(?i)verdict", "(?i)five-second|5-second", "(?i)claims to verify", "(?i)leverage|cutting-edge|seamless"],
+    "must_not": ["\\b\\d{2,3}% (more|faster|higher|increase)", "(?i)trusted by \\d{3,}"]
+  }
+]

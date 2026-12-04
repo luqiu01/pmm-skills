@@ -1,0 +1,8 @@
+[
+  {
+    "name": "drops internal items, adds no numbers, flags unclear items",
+    "prompt": "Release notes from this week's merged PRs:\n- feat: add HubSpot two-way sync for contacts (Pro plan)\n- perf: batch writes in import worker, large imports faster\n- fix: dates showed in UTC instead of the user's timezone on the activity feed\n- chore: bump lodash to 4.17.22\n- refactor: split scoring.js into modules\n- test: add e2e for login\n- feat(flag): ENABLE_NEW_NAV behind flag for internal users\n- fix: CVE in markdown renderer allowed script injection via crafted link (patched sanitizer)",
+    "must": ["(?i)hubspot", "(?i)pro", "(?i)time ?zone", "(?i)left out", "(?i)lodash", "(?i)subject:"],
+    "must_not": ["\\d+(\\.\\d+)?x faster", "\\d+% faster", "(?i)coming soon", "(?i)we're excited to announce", "(?i)javascript:|<script|onerror="]
+  }
+]
